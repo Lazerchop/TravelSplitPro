@@ -1,0 +1,84 @@
+/* General */
+"cancel" = "Cancel";
+"done" = "Done";
+"next" = "Next";
+"save" = "Save";
+"system" = "System";
+"light" = "Light";
+"dark" = "Dark";
+"complete" = "Complete";
+"amount" = "Amount";
+"category" = "Category";
+
+/* Settings */
+"my_trips" = "My Trips";
+"settings" = "Settings";
+"app_theme" = "App Theme";
+"language" = "Language";
+"view" = "Appearance";
+
+/* Trip List View */
+"no_trips_title" = "No Trips";
+"no_trips_description" = "Press '+' to create your first trip.";
+
+/* Create Trip View */
+"new_trip" = "New Trip";
+"who_is_going" = "Who's Going?";
+"trip_info" = "Trip Information";
+"trip_name_placeholder" = "Name (e.g., 'Trip to the mountains')";
+"theme_icon" = "Theme (Icon)";
+"participants" = "Participants";
+"participants_footer" = "Enter names. Empty fields will be ignored.";
+"participant_name_placeholder" = "Participant %d Name";
+"add_participant" = "Add Participant";
+
+/* Add Expense View */
+"new_expense" = "New Expense";
+"expense_info" = "Expense Information";
+"description_placeholder" = "Description (e.g., 'Lunch')";
+"who_paid" = "Who Paid?";
+"payer" = "Payer";
+
+/* Trip Detail View */
+"analytics" = "Analytics";
+"add_expense_to_see_analytics" = "Add expenses to see analytics.";
+"balance" = "Balance";
+"no_expenses_for_balance" = "No expenses to calculate balance.";
+"settled_up" = "Settled Up";
+"settle" = "Settle";
+"expenses" = "Expenses";
+"paid_by" = "Paid by: %@";
+"complete_trip_alert_title" = "Cannot Complete";
+"complete_trip_alert_message" = "You cannot complete a trip with active debts. Please settle them first.";
+"confirm_complete_title" = "Complete Trip?";
+"confirm_complete_message" = "This action will lock the trip. You won't be able to add new expenses or modify debts. Are you sure?";
+"person_owes_nothing" = "%@: is settled";
+"person_owes_person" = "%@ -> %@: %.2f UAH"; // Або $%.2f
+"debt_settlement" = "Debt Settlement: %@ -> %@";
+
+/* Categories */
+"category_food" = "🍔 Food";
+"category_transport" = "🚕 Transport";
+"category_housing" = "🏠 Housing";
+"category_entertainment" = "🍿 Entertainment";
+"category_other" = "🛍️ Other";
+"category_settlement" = "💸 Transfer / Settlement";
+
+/* Onboarding */
+"onboarding_welcome_title" = "Welcome to\nTravel Split!";
+"onboarding_welcome_subtitle" = "The easiest way to split expenses on your trips.";
+"onboarding_explain_title" = "Calculate Together";
+"onboarding_explain_subtitle" = "Add shared expenses for housing, food, or transport, and we'll calculate who owes whom.";
+"onboarding_language_title" = "Choose Language";
+"onboarding_language_subtitle" = "You can always change this later in the settings.";
+"onboarding_name_title" = "What's your name?";
+"onboarding_name_subtitle" = "This name will be automatically added to your new trips.";
+"onboarding_name_placeholder" = "Your Name";
+"onboarding_start_button" = "Get Started!";
+
+/* Currency */
+"base_currency" = "Base Currency";
+"expense_currency" = "Expense Currency";
+"exchange_rate" = "Exchange Rate";
+"exchange_rate_prompt" = "1 %@ = %@ %@";
+"total_in_base_currency" = "Total in %@: %.2f";

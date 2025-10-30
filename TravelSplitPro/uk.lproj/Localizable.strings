@@ -1,0 +1,84 @@
+/* General */
+"cancel" = "Скасувати";
+"done" = "Готово";
+"next" = "Далі";
+"save" = "Зберегти";
+"system" = "Системна";
+"light" = "Світла";
+"dark" = "Темна";
+"complete" = "Завершити";
+"amount" = "Сума";
+"category" = "Категорія";
+
+/* Settings */
+"my_trips" = "Мої Подорожі";
+"settings" = "Налаштування";
+"app_theme" = "Тема додатку";
+"language" = "Мова";
+"view" = "Вигляд";
+
+/* Trip List View */
+"no_trips_title" = "Немає подорожей";
+"no_trips_description" = "Натисніть '+' щоб створити першу подорож.";
+
+/* Create Trip View */
+"new_trip" = "Нова подорож";
+"who_is_going" = "Хто їде?";
+"trip_info" = "Інформація про подорож";
+"trip_name_placeholder" = "Назва (напр., 'Поїздка в гори')";
+"theme_icon" = "Тема (Іконка)";
+"participants" = "Учасники";
+"participants_footer" = "Введіть імена. Порожні поля будуть проігноровані.";
+"participant_name_placeholder" = "Ім'я учасника %d";
+"add_participant" = "Додати учасника";
+
+/* Add Expense View */
+"new_expense" = "Нова витрата";
+"expense_info" = "Інформація про витрату";
+"description_placeholder" = "Опис (напр., 'Обід')";
+"who_paid" = "Хто платив?";
+"payer" = "Платник";
+
+/* Trip Detail View */
+"analytics" = "Аналітика";
+"add_expense_to_see_analytics" = "Додайте витрати, щоб побачити аналітику.";
+"balance" = "Баланс";
+"no_expenses_for_balance" = "Немає витрат, щоб розрахувати борг.";
+"settled_up" = "Квити";
+"settle" = "Погасити";
+"expenses" = "Витрати";
+"paid_by" = "Платив: %@";
+"complete_trip_alert_title" = "Неможливо завершити";
+"complete_trip_alert_message" = "Ви не можете завершити подорож, поки є активні борги. Будь ласка, погасіть їх.";
+"confirm_complete_title" = "Завершити подорож?";
+"confirm_complete_message" = "Ця дія заблокує подорож. Ви не зможете додавати нові витрати або змінювати борги. Ви впевнені?";
+"person_owes_nothing" = "%@: нікому не винен";
+"person_owes_person" = "%@ -> %@: %.2f грн";
+"debt_settlement" = "Погашення боргу: %@ -> %@";
+
+/* Categories */
+"category_food" = "🍔 Їжа";
+"category_transport" = "🚕 Транспорт";
+"category_housing" = "🏠 Житло";
+"category_entertainment" = "🍿 Розваги";
+"category_other" = "🛍️ Інше";
+"category_settlement" = "💸 Переказ / Погашення";
+
+/* Onboarding */
+"onboarding_welcome_title" = "Вітаємо у\nTravel Split!";
+"onboarding_welcome_subtitle" = "Найпростіший спосіб ділити витрати у подорожах.";
+"onboarding_explain_title" = "Рахуйте разом";
+"onboarding_explain_subtitle" = "Додавайте спільні витрати на житло, їжу чи транспорт, а ми порахуємо, хто кому винен.";
+"onboarding_language_title" = "Оберіть мову";
+"onboarding_language_subtitle" = "Ви завжди можете змінити це пізніше у налаштуваннях.";
+"onboarding_name_title" = "Як вас звати?";
+"onboarding_name_subtitle" = "Це ім'я буде автоматично додаватися до ваших нових подорожей.";
+"onboarding_name_placeholder" = "Ваше ім'я";
+"onboarding_start_button" = "Почати!";
+
+/* Currency */
+"base_currency" = "Базова валюта";
+"expense_currency" = "Валюта витрати";
+"exchange_rate" = "Курс обміну";
+"exchange_rate_prompt" = "1 %@ = %@ %@";
+"total_in_base_currency" = "Всього в %@: %.2f";
